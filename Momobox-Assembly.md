@@ -25,6 +25,22 @@ Mark the magnet that will go in the momobox lid accordingly.
 
 Failure to correctly determine magnet polarity will cause the hall sensor to not work properly. There are a couple of opportunities along the way check that this was done properly.
 
+## Building the hall sensor board
+A hall effect sensor can be thought of a switch that is activated when placed in the vicinity of a magnet. The [hall sensor used in the momobox](https://www.adafruit.com/product/158) is unipolar and low-sensitivity. **Getting the placement of the hall sensor relative to the magnet correct is critical for momobox to function.**
+
+Using prototype PCB board, construct the following circuit with the hall sensor mounted as shown in the photos below.
+Hall Sensor | RPi Pico | 10 kOhm Resistor
+--- | --- | ---
+1 | 3V3 | X
+2 | GND | 
+3 | GP8 | X
+
+![Hall sensor pin numbering & polarity. Source: https://cdn-shop.adafruit.com/datasheets/US5881_rev007.pdf](https://user-images.githubusercontent.com/24726961/226204692-a5355eee-0dfb-430e-84c8-eb073e9ca1bf.png)
+
+Make two 90° bends in the hall sensor leads such that the sensor will mount with the front of the sensor (South pole in the image above) faces the edge of the magnet. The (very crude) example below shows this board as constructed.
+
+![Hall sensor board construction](https://user-images.githubusercontent.com/24726961/226204747-a559e93e-1308-4250-9ed0-ee5429b6ae2f.png)
+
 
 
 
