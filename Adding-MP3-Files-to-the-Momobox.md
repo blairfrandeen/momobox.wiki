@@ -19,7 +19,9 @@ Remove the SD card from momobox, and mount the SD card to your PC using an SD ca
 Simply copy the MP3 files to the SD card.
 
 ## Registering an MP3 on the momobox
-_This process is a work in progress - some utilities need to be written to make it smoother, and the library needs to be in a separate file from code.py_
+_This process is a work in progress - some utilities need to be written to make it smoother._
+
+
 Connect the momobox to your computer and go to the serial console by running
 ```sh
 screen /dev/ttyACM0
@@ -30,8 +32,21 @@ Making RFID request
 Found RFID key: 88047126
 That song isn't registered!
 ```
-Copy the RFID key (`88047126` in this case) and add the following entry to the `LIBRARY` variable in src/code.py:
-```python
-    "<RFID KEY>": "/sd/<NEW_MP3_FILE>",
+
+If this is the first time adding songs to the momobox, create a _library.txt_ file for the library index.
+
+Copy the RFID key (`88047126` in this case) and add the following entry to a new line in library.txt:
 ```
-Save code.py and upload it to the momobox. This should restart the momobox, and the new MP3 file should be registered.
+<RFID KEY>, /sd/<NEW_MP3_FILE>,
+```
+An example library.text file looks like this:
+```
+88046318, /sd/wildthings.mp3
+8804710a, /sd/greeneggs.mp3
+8804635b, /sd/peppa.mp3
+88047126, /sd/cat_in_the_hat.mp3
+88047108, /sd/mickey_mouse_mono.mp3
+88047116, /sd/wheels_mono.mp3
+```
+
+Save library.txt and upload it to the momobox. This should restart the momobox, and the new MP3 file should be registered.
