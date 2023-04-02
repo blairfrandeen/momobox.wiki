@@ -4,7 +4,7 @@ One of the best things about the momobox being open source is that you can creat
 ## Getting Audio Files
 You can record yourself or your family reading stories or singing songs! If you want to use audio from YouTube, a free service such as https://youtubemp3free.com/ works well.
 
-See [Adding-MP3-Files-to-the-Momobox.md](Adding MP3 Files to the Momobox) for directions on how to add new songs.
+See [[Adding-MP3-Files-to-the-Momobox]] for directions on how to add new songs.
 
 ## List of Momies
 Model | Audio
