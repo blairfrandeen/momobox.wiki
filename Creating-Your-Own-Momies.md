@@ -1,6 +1,11 @@
 # Creating Your Own Momies
 One of the best things about the momobox being open source is that you can create literally any kind of momie! The models linked on this page are what I've built so far. However, not all momies need to be 3D printed! Anything that can be glued on top of the stage can be momie.
 
+## Getting Audio Files
+You can record yourself or your family reading stories or singing songs! If you want to use audio from YouTube, a free service such as https://youtubemp3free.com/ works well.
+
+See [Adding-MP3-Files-to-the-Momobox.md](Adding MP3 Files to the Momobox) for directions on how to add new songs.
+
 ## List of Momies
 Model | Audio
 --- | ---
