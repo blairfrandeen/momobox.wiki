@@ -1,5 +1,5 @@
 # CircuitPython Installation
-The momobox currently uses CircuitPython 8.0.2. The latest version of CircuitPython can be downloaded [here]. 
+The momobox currently uses CircuitPython 8.0.2. The latest version of CircuitPython can be downloaded [here](https://circuitpython.org/board/raspberry_pi_pico/). 
 
 To install CircuitPython to the Raspberry Pi Pico:
 1. Press and hold down the **BOOTSEL** button on top of the Pico, and connect it to your computer via USB. Keep holding the **BOOTSEL** button until the Pico mounts as a USB mass-storage device called **RPI-RP2**.
